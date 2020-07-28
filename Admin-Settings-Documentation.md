@@ -1,4 +1,3 @@
-# Getting Started
 This page describes the settings available on the Admin > Settings page of the web interface.
 
 ## Settings
