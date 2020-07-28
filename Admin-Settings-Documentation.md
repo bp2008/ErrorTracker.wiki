@@ -31,8 +31,8 @@ If you have a [GeolocationWebService](https://github.com/bp2008/GeolocationWebSe
 If you are using a reverse proxy server, you may want to pass real client IP addresses to the ErrorTracker service for logging purposes.  ErrorTracker supports learning real client IPs from the `X-Real-IP` or `X-Forwarded-For` headers, but first you must add the IP address of your reverse proxy server(s) here.
 
 ### useXRealIP
-If checked, ErrorTracker will read the `X-Real-IP` header if the request comes from a trusted reverse proxy server IP address.  Requires server restart for changes to take effect.
+If checked, ErrorTracker will read the `X-Real-IP` header if the request comes from a trusted reverse proxy server IP address.  **Requires server restart for changes to take effect.**
 
 ### useXForwardedFor
 If checked, ErrorTracker will read the `X-Forwarded-For` header if the request comes from a trusted reverse proxy server IP address. 
-Requires server restart for changes to take effect.
+**Requires server restart for changes to take effect.**
