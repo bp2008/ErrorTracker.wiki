@@ -13,7 +13,7 @@ The TCP port number for the web server to listen on for unsecured HTTP.
 The TCP port number for the web server to listen on for TLS-secured HTTPS.
 
 ### appPath
-The path you are hosting the server at.  Default: `/`.  If you are using a reverse proxy server that listens on a virtual directory, (e.g. `https://example.com/EventTracker/`), then set the virtual directory path here (e.g. `/EventTracker`).
+The path you are hosting the server at.  Default: `/`.  If you are using a reverse proxy server that listens on a virtual directory, (e.g. `https://example.com/EventTracker/`), then set the virtual directory path here (e.g. `/EventTracker/`).
 
 ### certificatePath
 The embedded web server automatically generates a self-signed certificate.  If you wish to use a different certificate, you can set the path to a `.pfx` file here.
