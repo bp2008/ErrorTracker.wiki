@@ -1,8 +1,38 @@
-# Admin Settings Documentation
-Text
+# Getting Started
+This page describes the settings available on the Admin > Settings page of the web interface.
 
-## Heading 2
-Text
+## Settings
 
-### Heading 3
-Text
+### systemName
+A short display name for your system, used mainly in page titles.
+
+### port_http
+The TCP port number for the web server to listen on for unsecured HTTP.
+
+### port_https
+The TCP port number for the web server to listen on for TLS-secured HTTPS.
+
+### appPath
+The path you are hosting the server at.  Default: `/`.  If you are using a reverse proxy server that listens on a virtual directory, (e.g. `https://example.com/EventTracker/`), then set the virtual directory path here (e.g. `/EventTracker`).
+
+### certificatePath
+The embedded web server automatically generates a self-signed certificate.  If you wish to use a different certificate, you can set the path to a `.pfx` file here.
+
+### certificatePassword
+If you've chosen `.pfx` file that requires a password, set the password here.
+
+### loginStyle
+The login page has a few styles to choose from.  The default style (`wallpaper`) loads a different image every day from bing.com.
+
+### geolocationWebServiceBaseUrl
+If you have a [GeolocationWebService](https://github.com/bp2008/GeolocationWebService) instance you'd like to use with ErrorTracker, you can set the URL of that server here.  (e.g. `http://127.0.0.1:52280/`).  ErrorTracker will use the geolocation web service to show location data when you click items in "Login History" tables.  All requests to the geolocation web service are made by the ErrorTrackerService process.
+
+### trustedProxyIPs
+If you are using a reverse proxy server, you may want to pass real client IP addresses to the ErrorTracker service for logging purposes.  ErrorTracker supports learning real client IPs from the `X-Real-IP` or `X-Forwarded-For` headers, but first you must give ErrorTracker the IP address of your reverse proxy server, and enable `useXRealIP` and/or `useXForwardedFor`.
+
+### useXRealIP
+If checked, ErrorTracker will read the `X-Real-IP` header if the request comes from a trusted reverse proxy server IP address.  Requires server restart for changes to take effect.
+
+### useXForwardedFor
+If checked, ErrorTracker will read the `X-Forwarded-For` header if the request comes from a trusted reverse proxy server IP address. 
+Requires server restart for changes to take effect.
