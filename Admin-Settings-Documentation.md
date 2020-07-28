@@ -1,4 +1,4 @@
-This page describes the settings available on the Admin > Settings page of the web interface.
+This page describes the settings available on the Admin > Settings page of the web interface.  Only users with admin privilege can access the Admin configuration interface.
 
 ## Settings
 
