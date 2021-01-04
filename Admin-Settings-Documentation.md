@@ -35,3 +35,30 @@ If checked, ErrorTracker will read the `X-Real-IP` header if the request comes f
 ### useXForwardedFor
 If checked, ErrorTracker will read the `X-Forwarded-For` header if the request comes from a trusted reverse proxy server IP address. 
 **Requires server restart for changes to take effect.**
+
+### smtpHost
+SMTP host name or IP address to send mail through. Required for email-based password reset functionality and internal error reporting features to be available.
+
+### smtpPort
+Port number for the SMTP connection.
+
+### smtpSsl
+Whether or not to use SSL for the SMTP connection.
+
+### smtpUser
+User name to use when authenticating with the SMTP server. (optional)
+
+### smtpPass
+Password to use when authenticating with the SMTP server. (optional)
+
+### smtpSendFrom
+Email address to send mail from.
+
+### defaultErrorEmail
+Email address or addresses, separated by semicolons or commas, to send error emails to.  This is for Error Tracker to notify the administrator of certain errors.
+
+### verboseSubmitLogging
+If checked, all event submissions will be logged to a file for debugging purposes.
+
+### serviceWorkerEnabled
+If checked, ErrorTracker will provide a service worker to connected clients to handle PUSH notifications.  PUSH notifications require the service worker to be enabled, and also require an HTTPS connection and a web browser that implements Web Push.
