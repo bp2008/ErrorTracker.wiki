@@ -62,3 +62,12 @@ If checked, all event submissions will be logged to a file for debugging purpose
 
 ### serviceWorkerEnabled
 If checked, ErrorTracker will provide a service worker to connected clients to handle PUSH notifications.  PUSH notifications require the service worker to be enabled, and also require an HTTPS connection and a web browser that implements Web Push.
+
+### backup
+If checked, backups of all the databases will be saved in the configured backup folder shortly after midnight each morning.  Backups are automatically deleted as they age.
+
+### backupPath
+Folder path to save backups in.
+
+### sevenZipCommandLineExePath
+Path to 7za executable. Required for database backups.
