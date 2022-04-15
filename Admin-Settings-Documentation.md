@@ -1,6 +1,6 @@
 ## Deprecation warning
 
-This page is deprecated and will no longer be updated, as ErrorTracker 2.0+ has settings documentation embedded into the admin interface.
+This wiki page is deprecated and will no longer be updated, as ErrorTracker 2.0+ has settings documentation embedded into the admin interface.
 
 This page describes the settings available on the Admin > Settings page of the web interface.  Only users with admin privilege can access the Admin configuration interface.
 
